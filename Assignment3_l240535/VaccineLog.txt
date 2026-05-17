@@ -1,0 +1,10 @@
+Patient No: 1 | Thread ID: 125459884930752 | Status: Not Infected
+Patient No: 2 | Thread ID: 125459876538048 | Status: Not Infected
+Patient No: 3 | Thread ID: 125459868145344 | Status: Not Infected
+Patient No: 4 | Thread ID: 125459859752640 | Status: Not Infected
+Patient No: 5 | Thread ID: 125459851359936 | Status: Infected
+Patient No: 6 | Thread ID: 125459842967232 | Status: Not Infected
+Patient No: 7 | Thread ID: 125459834574528 | Status: Not Infected
+Patient No: 8 | Thread ID: 125459752810176 | Status: Infected
+Patient No: 9 | Thread ID: 125459744417472 | Status: Not Infected
+Patient No: 10 | Thread ID: 125459736024768 | Status: Not Infected
